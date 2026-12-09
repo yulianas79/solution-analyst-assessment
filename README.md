@@ -1,4 +1,4 @@
-# Solution Design — Aplikasi Pinjaman Online PT XYZ
+# Solution Design - Aplikasi Pinjaman Online PT XYZ
 
 **Ruang lingkup** · Registrasi dengan KTP dan foto diri, login dengan password atau biometrik, pengajuan dan keputusan pinjaman, notifikasi persetujuan, serta ringkasan utang dan tagihan bulanan.
 
